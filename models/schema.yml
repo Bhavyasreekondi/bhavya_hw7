@@ -1,0 +1,9 @@
+
+models:
+  - name: session_summary
+    columns:
+      - name: sessionId
+        tests:
+          - not_null
+          - unique
+
